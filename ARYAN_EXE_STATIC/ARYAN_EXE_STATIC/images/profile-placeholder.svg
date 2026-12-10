@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
-<rect width="800" height="1000" fill="#111"/><g fill="none" stroke="#444" stroke-width="3"><path d="M80 80h640v840H80z"/><path d="M110 110h580v780H110z" stroke-dasharray="8 12"/></g>
-<text x="400" y="450" fill="#777" font-family="monospace" font-size="42" text-anchor="middle">YOUR PHOTO</text><text x="400" y="510" fill="#555" font-family="monospace" font-size="22" text-anchor="middle">ADD IMAGE HERE</text>
-</svg>
